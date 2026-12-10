@@ -1,3 +1,7 @@
+> **⚠️ DEPRECATED:** `phipkit` is no longer maintained and has been archived.
+
+---
+
 [![Tests](https://github.com/openvax/phipkit/actions/workflows/tests.yml/badge.svg)](https://github.com/openvax/phipkit/actions/workflows/tests.yml)
 
 # phipkit
